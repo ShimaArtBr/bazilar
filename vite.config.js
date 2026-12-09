@@ -69,7 +69,6 @@ export default defineConfig(() => {
         trilha_int_level10: resolve(__dirname, 'trilha/interativos/level-10.html'),
         trilha_int_level12: resolve(__dirname, 'trilha/interativos/level-12.html'),
         },
-        external: [/^\/public\//],
       },
     },
 

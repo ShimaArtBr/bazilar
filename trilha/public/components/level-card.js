@@ -9,18 +9,18 @@
  * Pode ser sobrescrito passando um array customizado para renderLevelCards.
  */
 export const LEVELS = [
-  { num: 1,  glyph: '無', name: 'O Vazio Primordial',               group: 'A Raiz',       question: 'De onde tudo começa?',                 interactive: false, href: 'src/levels/level-01.html' },
-  { num: 2,  glyph: '陰', name: 'A Primeira Divisão',               group: 'A Raiz',       question: 'Por que existe dualidade?',             interactive: false, href: 'src/levels/level-02.html' },
-  { num: 3,  glyph: '道', name: 'A Cosmogênese',                    group: 'A Raiz',       question: 'Como o universo se desdobra?',           interactive: false, href: 'src/levels/level-03.html' },
-  { num: 4,  glyph: '卦', name: 'Os Oito Trigramas',                group: 'O Tronco',     question: 'Como a dualidade gera complexidade?',    interactive: false, href: 'src/levels/level-04.html' },
-  { num: 5,  glyph: '行', name: 'As Cinco Fases',                   group: 'O Tronco',     question: 'Como a energia se move?',               interactive: true,  href: 'src/levels/level-05.html' },
-  { num: 6,  glyph: '干', name: 'Os Dez Troncos',                   group: 'Os Galhos',    question: 'Quais são as qualidades do Céu?',        interactive: true,  href: 'src/levels/level-06.html' },
-  { num: 7,  glyph: '支', name: 'Os Doze Ramos',                    group: 'Os Galhos',    question: 'Quais são as qualidades da Terra?',      interactive: true,  href: 'src/levels/level-07.html' },
-  { num: 8,  glyph: '甲', name: 'O Ciclo de Sessenta',              group: 'Os Galhos',    question: 'Como Céu e Terra se combinam?',         interactive: false, href: 'src/levels/level-08.html' },
-  { num: 9,  glyph: '柱', name: 'O Mapa dos Quatro Pilares',        group: 'As Folhas',    question: 'O que é o meu BaZi?',                   interactive: true,  href: 'src/levels/level-09.html' },
-  { num: 10, glyph: '神', name: 'O Mestre do Dia e os Dez Deuses',  group: 'As Folhas',    question: 'Quem sou eu neste mapa?',               interactive: true,  href: 'src/levels/level-10.html' },
-  { num: 11, glyph: '運', name: 'Os Grandes Ciclos',                group: 'Os Frutos',    question: 'Como o tempo me transforma?',           interactive: false, href: 'src/levels/level-11.html' },
-  { num: 12, glyph: '生', name: 'Os 12 Estágios de Vida',           group: 'Os Frutos',    question: 'Em que fase estou agora?',              interactive: true,  href: 'src/levels/level-12.html' },
+  { num: 1,  glyph: '無', name: 'O Vazio Primordial',               group: 'A Raiz',       question: 'De onde tudo começa?',                 interactive: false, href: '/trilha/level-01.html' },
+  { num: 2,  glyph: '陰', name: 'A Primeira Divisão',               group: 'A Raiz',       question: 'Por que existe dualidade?',             interactive: false, href: '/trilha/level-02.html' },
+  { num: 3,  glyph: '道', name: 'A Cosmogênese',                    group: 'A Raiz',       question: 'Como o universo se desdobra?',           interactive: false, href: '/trilha/level-03.html' },
+  { num: 4,  glyph: '卦', name: 'Os Oito Trigramas',                group: 'O Tronco',     question: 'Como a dualidade gera complexidade?',    interactive: false, href: '/trilha/level-04.html' },
+  { num: 5,  glyph: '行', name: 'As Cinco Fases',                   group: 'O Tronco',     question: 'Como a energia se move?',               interactive: true,  href: '/trilha/level-05.html' },
+  { num: 6,  glyph: '干', name: 'Os Dez Troncos',                   group: 'Os Galhos',    question: 'Quais são as qualidades do Céu?',        interactive: true,  href: '/trilha/level-06.html' },
+  { num: 7,  glyph: '支', name: 'Os Doze Ramos',                    group: 'Os Galhos',    question: 'Quais são as qualidades da Terra?',      interactive: true,  href: '/trilha/level-07.html' },
+  { num: 8,  glyph: '甲', name: 'O Ciclo de Sessenta',              group: 'Os Galhos',    question: 'Como Céu e Terra se combinam?',         interactive: false, href: '/trilha/level-08.html' },
+  { num: 9,  glyph: '柱', name: 'O Mapa dos Quatro Pilares',        group: 'As Folhas',    question: 'O que é o meu BaZi?',                   interactive: true,  href: '/trilha/level-09.html' },
+  { num: 10, glyph: '神', name: 'O Mestre do Dia e os Dez Deuses',  group: 'As Folhas',    question: 'Quem sou eu neste mapa?',               interactive: true,  href: '/trilha/level-10.html' },
+  { num: 11, glyph: '運', name: 'Os Grandes Ciclos',                group: 'Os Frutos',    question: 'Como o tempo me transforma?',           interactive: false, href: '/trilha/level-11.html' },
+  { num: 12, glyph: '生', name: 'Os 12 Estágios de Vida',           group: 'Os Frutos',    question: 'Em que fase estou agora?',              interactive: true,  href: '/trilha/level-12.html' },
 ];
 
 /**
