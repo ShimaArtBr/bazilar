@@ -10,7 +10,7 @@
 <meta name="tempo_leitura" content="6 min">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400;0,500;0,700;1,400;1,500&family=Noto+Sans:ital,wght@0,300;0,400;0,500;0,600;1,300&family=JetBrains+Mono:wght@400;500&family=Noto+Serif+TC:wght@400;500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400;0,500;0,700;1,400;1,500&family=Noto+Sans:ital,wght@0,300;0,400;0,500;0,600;1,300&family=JetBrains+Mono:wght@400;500&family=Noto+Serif+SC:wght@400;500&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="../src/styles/tokens.css">
 <link rel="stylesheet" href="./trilha.css">
 <style>
@@ -58,7 +58,7 @@
 <header class="hero" aria-labelledby="level-title">
   <span class="hero-glyph" aria-hidden="true">干</span>
   <div class="ha">
-    <p class="he">Nível 06 · Os Galhos · 6 min · Interativo</p>
+    <p class="he">Nível 06 · Os Galhos · 6 min · Interativo · <a href="/trilha/interativos/level-06.html" style="color:var(--gold);text-decoration:none">↗ versão interativa</a></p>
     <h1 class="ht" id="level-title">Os Dez Troncos<br><em>Celestiais</em></h1>
     <blockquote class="hero-question">
       Você conhece pessoas que parecem nascidas para liderar — que entram numa sala e naturalmente
@@ -227,7 +227,7 @@
 </footer>
 
 <script type="module">
-  import { initNav } from '/public/components/nav.js';
+  import { initNav } from './public/components/nav.js';
   initNav({ current: 6, total: 12 });
 
   // Dados dos 10 troncos — ordem: Yang(Água Madeira Fogo Terra Metal) + Yin(Água Madeira Fogo Terra Metal)
